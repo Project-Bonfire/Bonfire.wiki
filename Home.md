@@ -1,3 +1,6 @@
+<a href="https://youtu.be/OzL6hIlrKv4" target="_blank"><img src="http://img.youtube.com/vi/OzL6hIlrKv4/0.jpg"  
+alt="IMAGE ALT TEXT HERE" align="right" width="240" height="180" border="10" /></a>
+
 Welcome to Bonfire Project Wiki, This project contains the following parts:
 * NoC Routers:
   * [[Baseline router]]
@@ -6,9 +9,6 @@ Welcome to Bonfire Project Wiki, This project contains the following parts:
 * [[Synthesis reports]]
 
 To get started please refer to the [[user manual]] page.
-
-<a href="https://youtu.be/OzL6hIlrKv4" target="_blank"><img src="http://img.youtube.com/vi/OzL6hIlrKv4/0.jpg"  
-alt="IMAGE ALT TEXT HERE" align="right" width="240" height="180" border="10" /></a>
 
 **For fault tolerant version please refer to the [Bonfire Legacy repository](https://github.com/Project-Bonfire/Bonfire_legacy)**
 
