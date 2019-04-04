@@ -1,16 +1,17 @@
 1. Clone the repository
-2. open a terminal and navigate to the Bonfire directory
-3. make sure that your modelsim works properly from your terminal
-4. use the simulate.py script to generate and simulate the system.
-5. all the simulation files would be stored in Bonfire/tmp/simul_temp folder
+2. Open a terminal and navigate to the Bonfire directory
+3. Make sure that your modelsim works properly from your terminal
+4. Use the simulate.py script to generate and simulate the system.
+5. All the simulation files will be stored in Bonfire/tmp/simul_temp folder
 
 
 ***
 
 ### Examples
-* `python simulate.py -D 4 -credit_based_FC -Rand 0.01 -PS 8 8 -sim 10000 -end 11000` generates a 4X4 mesh NoC with credit based flow control and connects it to random traffic pattern generators with injection rate of 0.1 and packet length of 8. the script finally will inject the packets until 10000 ns. and runs the simulation for 11000. 
+* `python3 simulate.py -D 4 4 -Rand 0.01 -PS 8 8 -sim 10000 -end 12000` - runs a 4x4 network with packet injection rate of 0.01 and packet size of 8 flits. The injection of packets will stop at 10000 ns and simulation will stop at 12000 ns.
 
-The simulation will automatically run and show the waveform of the important signals. If simulation is successful and all packets and flits are transmitted successfully, you should be able to see that the number of lines in received.txt and sent.txt files match. Also, the program shows the results after exiting ModelSim. You should see packet loss as 0.00% if everything went fine. 
+* `python simulate.py -D 2 2 -Rand 0.02 -PS 8 8 -sim 10000 -end 12000 -lat` - runs a 2x2 network with packet injection rate of 0.02 and packet size of 8 flits. The injection of packets will stop at 10000 ns and simulation will stop at 12000 ns. At the end of simulation the tool reports the latency results!.
 
-* `python simulate.py -D 2 -credit_based_FC -packet_drop -FC -FI -NI_Test -SHMU -Rand 0.01 -PS 8 8 -sim 10000 -end 11000` generates a 2x2 credit based router with packet dropping FIFO and Fault injectors with SHMU mapped on processing elements. (the Testbench fakes the PEs).
+* `python simulate.py -D 4 4 -vc -Rand 0.05 -PS 8 8 -sim 10000 -end 12000` - runs a 4x4 network with virtual channels.  Packet injection rate is 0.01 and packet size is 8 flits. the injection of packets will stop at 10000 ns and simulation will stop at 12000 ns.
 
+The simulation will automatically run and show the waveform of important signals. If simulation is successful and all packets and flits are transmitted successfully, you should be able to see that the number of lines in received.txt and sent.txt files match. Also, the program shows the results after exiting ModelSim. You should see packet loss as 0.00% if everything went fine. 
