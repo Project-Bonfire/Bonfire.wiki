@@ -1,16 +1,9 @@
-<img width="350"  align="right" alt="" src="https://cloud.githubusercontent.com/assets/6337603/22201424/3f3c954a-e16c-11e6-9ef9-e3fe965dde45.png">
-
 Welcome to Bonfire Project Wiki, This project contains the following parts:
 * NoC Routers:
-  * [[Credit-based router]]
-  * [[Handshaking Router]]
-* Processing Element and [[Network Interface (NI)]]
-* [[Fault Detection]]
-* [[Fault Management]]
-* [[Light-Weight (LW) Network (Deprecated)]]
-* [[Synthesis reports]]  
-* [[Chip Implementation]]
-
+  * [[Baseline router]]
+  * [[Router with virtual channels]]
+* [[Network Interface (NI)]]
+* [[Synthesis reports]]
 
 To get started please refer to the [[user manual]] page.
 
