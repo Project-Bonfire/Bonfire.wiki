@@ -1,0 +1,14 @@
+- [[Home]]
+- [[User Manual]]
+- Routers
+  - [[Baseline router]]
+  - [[Router with virtual channels]]
+- Components
+  - [[Allocator (for arbitration)]]
+  - [[FIFO]]
+  - [[FIFO (for buffering input data)]]
+  - [[LBDR (for routing computation)]]
+  - [[XBAR (Crossbar switch)]]
+  - [[Network Interface (NI)]]
+- [[Packet format]]
+- [[Synthesis reports]]
