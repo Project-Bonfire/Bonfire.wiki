@@ -22,6 +22,8 @@ To get started please refer to the [[user manual]] page.
     * Tsotne Putkaradze
     * Nevin George 
     * Stephen Adeboye Oyeniran 
+    * Jaan Raik
+    * Cesar G. Chaves
 
 ***
 
